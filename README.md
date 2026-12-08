@@ -16,3 +16,4 @@ Conformément aux règles du projet :
 
 ## Utilisation
 Exécutez les scripts Python pour tester les interactions, ou ouvrez `index.html` dans un navigateur.
+#Commentaire pour branche Dev
